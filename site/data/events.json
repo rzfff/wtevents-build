@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:10:00Z",
+ "generated_at": "2026-12-11T14:40:00Z",
  "build": "inc18-20261211",
  "counts": {
   "events": 976,
@@ -47232,7 +47232,14 @@
    "end_precision": "none",
    "end_raw": "预购开放至实装(官方未标注截止;历届预购随载具入库的大版本结束)",
    "dm_event": null,
-   "vehicles": [],
+   "vehicles": [
+    {
+     "id": "mirage_2000_9ead_uae",
+     "name_zh": "▄Mirage 2000-9EAD",
+     "name_en": "Mirage 2000-9EAD",
+     "image": "/wtapi/assets/images/mirage_2000_9ead_uae.png"
+    }
+   ],
    "awards": [
     "预购包 $79.99:Mirage 2000-9EAD(法国 VIII 级高级战机)+30 天高级账号+3,000 金鹰",
     "预购限定:「沙漠之翼」(Wings of the Desert)称号 + 「沙漠猎鹰」(Desert Falcon)贴花"
@@ -47248,7 +47255,7 @@
    "deadlines": [],
    "sub_events": [],
    "tasks": null,
-   "notes": "Mirage 2000-9EAD=阿拉伯联合酋长国空军操作的多用途战机,游戏内为幻影家族最现代化改型:三角翼高速高机动;空战挂 MICA-EM(主动雷达头,超视距)+ R550 Magic 2(全向红外,游戏内最佳短程弹之一);对地有「狙击手」(Sniper)瞄准吊舱与最多 4 枚 PGM 500/3 精确制导炸弹(人在回路 MITL);配先进雷达/雷达告警器/自动投放干扰的自卫套件。载具暂未随 wtapi 2.61.0.64 入库(该版零新载具)——历届预购车通常随下个大版本入库,入库后补挂(同 fa_18d_late/q_5d 先例)。官方文 12-03 11:08 GMT 发布,哨兵 12-04 04:53 报新;2026-12-04 增量十七轮收录(预购属促销护栏)。",
+   "notes": "Mirage 2000-9EAD=阿拉伯联合酋长国空军操作的多用途战机,游戏内为幻影家族最现代化改型:三角翼高速高机动;空战挂 MICA-EM(主动雷达头,超视距)+ R550 Magic 2(全向红外,游戏内最佳短程弹之一);对地有「狙击手」(Sniper)瞄准吊舱与最多 4 枚 PGM 500/3 精确制导炸弹(人在回路 MITL);配先进雷达/雷达告警器/自动投放干扰的自卫套件。载具已随 wtapi 2.62.0.33 大版本(Spectre 35)入库(mirage_2000_9ead_uae,2026-12-11 第102轮补挂)。官方文 12-03 11:08 GMT 发布,哨兵 12-04 04:53 报新;2026-12-04 增量十七轮收录(预购属促销护栏)。",
    "sources": {
     "en": [
      "https://warthunder.com/en/news/10355"
